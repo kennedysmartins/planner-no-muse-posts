@@ -118,7 +118,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/pt/pt-11-sale.png
 - Legenda:
 
-> Motivo real da venda: janeiro acabou. Quem mais tem um desses para desapegar? #planner2027 #desapego
+> Motivo real da venda: 2026 acabou e ele nem percebeu. Quem mais tem um desses para desapegar? #planner2027 #desapego
 
 ### Imagem 12
 

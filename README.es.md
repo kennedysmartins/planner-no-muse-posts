@@ -104,7 +104,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/es/es-11-sale.png
 - Legenda:
 
-> El motivo real de la venta: se acabó enero. ¿Quién más tiene uno para soltar? #planner2027
+> El motivo real de la venta: 2026 terminó y él ni se enteró. ¿Quién más tiene uno para soltar? #planner2027
 
 ### Imagem 12
 

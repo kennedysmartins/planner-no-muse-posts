@@ -104,7 +104,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/en/en-11-sale.png
 - Legenda:
 
-> The real reason for selling: January ended. Who else has one to let go? #planner2027
+> The real reason for selling: 2026 ended and it never noticed. Who else has one to let go? #planner2027
 
 ### Imagem 12
 
