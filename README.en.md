@@ -16,7 +16,7 @@ O Planner no Muse é um produto independente, sem vínculo com a Meta. As conver
 
 ## Imagens do feed
 
-Publicar nesta ordem, da 9 para a 1. No fim, fixar a 3, a 2 e a 1.
+Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Depois, da 10 à 13, uma por dia.
 
 ### Imagem 9
 
@@ -89,6 +89,38 @@ Publicar nesta ordem, da 9 para a 1. No fim, fixar a 3, a 2 e a 1.
 - Legenda:
 
 > Every year you buy a planner. Every year it stops in January. This one works the other way: you say what happened and it fills itself in. #planner2027
+
+### Imagem 10
+
+- Quando: 2027-01-01 12:00
+- Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/en/en-10-versus.png
+- Legenda:
+
+> No new app to forget about. Which one is sitting in your drawer? #planner2027
+
+### Imagem 11
+
+- Quando: 2027-01-02 12:00
+- Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/en/en-11-sale.png
+- Legenda:
+
+> The real reason for selling: January ended. Who else has one to let go? #planner2027
+
+### Imagem 12
+
+- Quando: 2027-01-03 12:00
+- Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/en/en-12-alerts.png
+- Legenda:
+
+> What was the last notification you ignored? #planner2027 #habits
+
+### Imagem 13
+
+- Quando: 2027-01-04 12:00
+- Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/en/en-13-bill.png
+- Legenda:
+
+> The intelligence is artificial. The bill is very real. How many subscriptions are you paying for? #planner2027
 
 ## Reels
 
