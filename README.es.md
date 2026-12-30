@@ -80,7 +80,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/es/es-2-install.png
 - Legenda:
 
-> Sin tienda y sin descargas. Te llega un archivo, se lo envías a tu Muse y él arma el planner. Necesitas Muse. Producto independiente, sin relación con Meta.
+> Sin tienda y sin descargas. Copias un prompt, lo pegas en tu Muse y él arma el planner. Necesitas Muse. Producto independiente, sin relación con Meta.
 
 ### Imagem 1
 

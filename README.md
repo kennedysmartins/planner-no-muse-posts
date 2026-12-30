@@ -86,7 +86,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Imagem: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/pt/pt-2-install.png
 - Legenda:
 
-> Não tem loja nem download. Chega um arquivo, você manda para o seu Muse e ele monta o planner para você.
+> Não tem loja nem download. Você copia um prompt, cola no seu Muse e ele monta o planner para você.
 >
 > Precisa ter o Muse. O produto é independente e não tem vínculo com a Meta.
 >
