@@ -1,6 +1,6 @@
 # Planner no Muse: posts de @plannerenmuse
 
-Imagens e reels em espanhol, para o perfil @plannerenmuse. Horário de Brasília. Os reels têm música. Só o reel narrado tem voz.
+Imagens e reels em espanhol, para o perfil @plannerenmuse. Horário de Brasília. Os reels têm música. Só os reels narrados têm voz.
 
 Calendários: [português](README.md), [inglês](README.en.md), [espanhol](README.es.md).
 
@@ -172,7 +172,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > No eres una persona desordenada. Envíaselo a quien lo necesite hoy.
 
-## Reel narrado
+## Reels narrados
 
 ### Este planner 2027 lo llenas por WhatsApp
 
@@ -182,3 +182,27 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Legenda:
 
 > Un audio, y el planner se llena solo. Comenta Muse y te mando el enlace. Conversación simulada. #planner2027
+
+### Olvida las apps de planner
+
+- Quando: 2027-01-08 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app-es.mp4
+- Sem música, para pôr uma do Instagram: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app-es-sem-musica.mp4
+- Legenda:
+
+> ¿Cuántas apps de planner ya silenciaste? Este vive dentro de Muse. Comenta Muse y te mando el enlace, y sígueme para que te llegue. Conversación simulada. #planner2027
+
+## Anúncio do Facebook
+
+Não publicar no perfil: é só para a campanha paga, e só depois do ok da pessoa dona do perfil.
+
+### Olvida las apps de planner
+
+- Stories e Reels (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio-es.mp4
+- Feed (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio-es-feed.mp4
+- Botão: Más información
+- Título: Olvida las apps de planner
+- Descrição: Un solo pago, sin mensualidad nuestra
+- Texto:
+
+> ¿Más apps que solo mandan avisos? No. Este planner vive dentro de Muse: tú le dices, él lo llena. Necesitas tener Muse. Producto independiente, sin vínculo con Meta.

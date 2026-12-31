@@ -1,6 +1,6 @@
 # Planner no Muse: posts de @plannerinmuse
 
-Imagens e reels em inglês, para o perfil @plannerinmuse. Horário de Brasília. Os reels têm música. Só o reel narrado tem voz.
+Imagens e reels em inglês, para o perfil @plannerinmuse. Horário de Brasília. Os reels têm música. Só os reels narrados têm voz.
 
 Calendários: [português](README.md), [inglês](README.en.md), [espanhol](README.es.md).
 
@@ -172,7 +172,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > You're not a messy person. Send this to someone who needs it today.
 
-## Reel narrado
+## Reels narrados
 
 ### You fill in this 2027 planner on WhatsApp
 
@@ -182,3 +182,27 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Legenda:
 
 > One voice message, and the planner fills itself in. Comment Muse and I'll send you the link. Simulated chat. #planner2027
+
+### Forget planner apps
+
+- Quando: 2027-01-08 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app-en.mp4
+- Sem música, para pôr uma do Instagram: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app-en-sem-musica.mp4
+- Legenda:
+
+> How many planner apps have you muted? This one lives inside Muse. Comment Muse and I'll send you the link, and follow me so it reaches you. Simulated chat. #planner2027
+
+## Anúncio do Facebook
+
+Não publicar no perfil: é só para a campanha paga, e só depois do ok da pessoa dona do perfil.
+
+### Forget planner apps
+
+- Stories e Reels (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio-en.mp4
+- Feed (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio-en-feed.mp4
+- Botão: Learn more
+- Título: Forget planner apps
+- Descrição: One payment, no subscription from us
+- Texto:
+
+> Done with apps that only send alerts? This planner lives inside Muse: you say it, it fills it in. You need Muse. Independent product, not affiliated with Meta.

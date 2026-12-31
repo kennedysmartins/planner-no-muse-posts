@@ -1,6 +1,6 @@
 # Planner no Muse: posts de @plannernomuse
 
-Imagens e reels em português, para o perfil @plannernomuse. Horário de Brasília. Os reels têm música. Só o reel narrado tem voz.
+Imagens e reels em português, para o perfil @plannernomuse. Horário de Brasília. Os reels têm música. Só os reels narrados têm voz.
 
 Calendários: [português](README.md), [inglês](README.en.md), [espanhol](README.es.md).
 
@@ -262,7 +262,7 @@ Ainda sem data. Só publicar quando a pessoa dona do perfil disser o dia e confi
 
 > Três dias é o meu recorde. Qual é o seu? #planner2027 #rotina
 
-## Reel narrado
+## Reels narrados
 
 ### Você preenche pelo WhatsApp
 
@@ -273,9 +273,20 @@ Ainda sem data. Só publicar quando a pessoa dona do perfil disser o dia e confi
 
 > Um áudio, e o planner se preenche. Comenta Muse que eu te mando o link. Conversa simulada. #planner2027 #organizacao
 
+### Esquece app de planner
+
+- Quando: 2027-01-08 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app.mp4
+- Sem música, para pôr uma do Instagram: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/esquece-app-sem-musica.mp4
+- Legenda:
+
+> Quantos apps de planner você já silenciou? Esse mora dentro do Muse. Comenta Muse que eu te mando o link, e me segue pra mensagem chegar. Conversa simulada. #planner2027 #organizacao
+
 ## Anúncio do Facebook
 
 Não publicar no perfil: é só para a campanha paga, e só depois do ok da pessoa dona do perfil.
+
+### Você preenche pelo WhatsApp
 
 - Stories e Reels (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio.mp4
 - Feed (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio-feed.mp4
@@ -288,3 +299,14 @@ Não publicar no perfil: é só para a campanha paga, e só depois do ok da pess
 - Texto:
 
 > Você manda um áudio, ele anota: o gasto vai para o orçamento, o dentista vai para a agenda. Metas, hábitos e água no mesmo lugar, dentro do Muse. Precisa ter o Muse. Produto independente, sem vínculo com a Meta. R$ 47, uma vez.
+
+### Esquece app de planner
+
+- Stories e Reels (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio.mp4
+- Feed (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/esquece-app-anuncio-feed.mp4
+- Botão: Saiba mais
+- Título: Chega de app de planner
+- Descrição: Um pagamento só, sem mensalidade nossa
+- Texto:
+
+> Chega de app que só manda notificação. Esse planner mora dentro do Muse: você fala, ele preenche. Precisa ter o Muse. Produto independente, sem vínculo com a Meta.
