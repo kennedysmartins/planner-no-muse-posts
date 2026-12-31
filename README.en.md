@@ -1,6 +1,6 @@
 # Planner no Muse: posts de @plannerinmuse
 
-Imagens e reels em inglês, para o perfil @plannerinmuse. Horário de Brasília. Os reels têm música e não têm narração.
+Imagens e reels em inglês, para o perfil @plannerinmuse. Horário de Brasília. Os reels têm música. Só o reel narrado tem voz.
 
 Calendários: [português](README.md), [inglês](README.en.md), [espanhol](README.es.md).
 
@@ -171,3 +171,14 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 - Legenda:
 
 > You're not a messy person. Send this to someone who needs it today.
+
+## Reel narrado
+
+### You fill in this 2027 planner on WhatsApp
+
+- Quando: 2027-01-06 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/pelo-whatsapp-en.mp4
+- Sem música, para pôr uma do Instagram: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/pelo-whatsapp-en-sem-musica.mp4
+- Legenda:
+
+> One voice message, and the planner fills itself in. Comment Muse and I'll send you the link. Simulated chat. #planner2027

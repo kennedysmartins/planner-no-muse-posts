@@ -1,6 +1,6 @@
 # Planner no Muse: posts de @plannernomuse
 
-Imagens e reels em português, para o perfil @plannernomuse. Horário de Brasília. Os reels têm música e não têm narração.
+Imagens e reels em português, para o perfil @plannernomuse. Horário de Brasília. Os reels têm música. Só o reel narrado tem voz.
 
 Calendários: [português](README.md), [inglês](README.en.md), [espanhol](README.es.md).
 
@@ -261,3 +261,30 @@ Ainda sem data. Só publicar quando a pessoa dona do perfil disser o dia e confi
 - Legenda sugerida:
 
 > Três dias é o meu recorde. Qual é o seu? #planner2027 #rotina
+
+## Reel narrado
+
+### Você preenche pelo WhatsApp
+
+- Quando: 2027-01-05 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/pelo-whatsapp.mp4
+- Sem música, para pôr uma do Instagram: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/narrado/pelo-whatsapp-sem-musica.mp4
+- Legenda:
+
+> Um áudio, e o planner se preenche. Comenta Muse que eu te mando o link. Conversa simulada. #planner2027 #organizacao
+
+## Anúncio do Facebook
+
+Não publicar no perfil: é só para a campanha paga, e só depois do ok da pessoa dona do perfil.
+
+- Stories e Reels (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio.mp4
+- Feed (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio-feed.mp4
+- Reserva sem o mascote (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio-sem-mascote.mp4
+- Reserva sem o mascote (4:5): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/anuncio/pelo-whatsapp-anuncio-sem-mascote-feed.mp4
+- Botão: Saiba mais
+- Título: O planner que você preenche falando
+- Descrição: Um pagamento só, sem mensalidade nossa
+- Preço do texto: vale até 2027-01-15. Depois, trocar R$ 47 por R$ 67
+- Texto:
+
+> Você manda um áudio, ele anota: o gasto vai para o orçamento, o dentista vai para a agenda. Metas, hábitos e água no mesmo lugar, dentro do Muse. Precisa ter o Muse. Produto independente, sem vínculo com a Meta. R$ 47, uma vez.
