@@ -154,7 +154,15 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > Ele só quer saber se você está bem. E o seu cartão. Quantos apps desses você ainda paga? #planner2027
 
-### 3. 365 bolinhas
+### 3. Por dentro
+
+- Quando: 2027-01-02 20:00
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/i-por-dentro.mp4
+- Legenda:
+
+> Todo planner é lindo em janeiro. Olha este por dentro. #planner2027 #organizacao
+
+### 4. 365 bolinhas
 
 - Quando: 2027-01-03 20:00
 - Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/m-365-bolinhas.mp4
@@ -162,7 +170,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > 365 bolinhas, e 53 são só suas. O que você quer fazer com elas? #2027 #reflexao
 
-### 4. Caderno mês a mês
+### 5. Caderno mês a mês
 
 - Quando: 2027-01-04 20:00
 - Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/n-caderno-mes-a-mes.mp4
@@ -170,7 +178,7 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > Na segunda eu volto. Hoje é segunda. #segundafeira #planner
 
-### 5. Chuva na janela
+### 6. Chuva na janela
 
 - Quando: 2027-01-06 22:00
 - Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/p-chuva-na-janela.mp4
@@ -178,10 +186,78 @@ Publicar nesta ordem: primeiro da 9 para a 1, e então fixar a 3, a 2 e a 1. Dep
 
 > Você não é uma pessoa desorganizada. Manda para quem precisa ler isso hoje. #rotina
 
-### 6. Nota fiscal do ano
+### 7. Nota fiscal do ano
 
 - Quando: 2027-01-07 20:00
 - Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/l-nota-fiscal-do-ano.mp4
 - Legenda:
 
 > A nota fiscal de 2026 chegou. Qual item é o seu? #janeiro #humor
+
+## Reels em 3D
+
+Ainda sem data. Só publicar quando a pessoa dona do perfil disser o dia e confirmar a legenda.
+
+### Mais um app de planner?
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/nao-e-app.mp4
+- Legenda sugerida:
+
+> Quantos apps de planner você já largou? #planner2027 #organizacao
+
+### 1º de janeiro x 4 de janeiro
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/janeiro.mp4
+- Legenda sugerida:
+
+> A versão de 1º de janeiro prometeu demais. Qual meta já virou outra coisa? #metas2027 #humor
+
+### Criar conta no app de planner
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/captcha.mp4
+- Legenda sugerida:
+
+> Selecione todas as segundas em que você ia começar. Quantas deu? #segundafeira #humor
+
+### Abrir a terça? Só no premium
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/terca-premium.mp4
+- Legenda sugerida:
+
+> O domingo é grátis. Já o resto da semana... #planner2027 #humor
+
+### App de planner às 3 da manhã
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/madrugada.mp4
+- Legenda sugerida:
+
+> Três da manhã e ele quer saber se você bebeu água. Qual app é assim com você? #humor #rotina
+
+### Tentando apagar o app de planner
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/apagar.mp4
+- Legenda sugerida:
+
+> Tem certeza? Certeza mesmo? Qual app não te deixou ir embora? #humor #planner
+
+### Em que mês seu planner parou?
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/uma-mensagem.mp4
+- Legenda sugerida:
+
+> O meu parou em março. E o seu? #planner2027 #organizacao
+
+### Baixou o app e largou em 3 dias?
+
+- Quando: a definir
+- Vídeo: https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/videos/3d/tres-dias.mp4
+- Legenda sugerida:
+
+> Três dias é o meu recorde. Qual é o seu? #planner2027 #rotina
