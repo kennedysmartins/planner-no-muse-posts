@@ -295,7 +295,7 @@ Não publicar no perfil: é só para a campanha paga, e só depois do ok da pess
 - Botão: Saiba mais
 - Título: O planner que você preenche falando
 - Descrição: Um pagamento só, sem mensalidade nossa
-- Preço do texto: vale até 2027-01-15. Depois, trocar R$ 47 por R$ 67
+- Preço do texto: vale até 2027-01-15. Depois, trocar R$ 47 por R$ 119
 - Texto:
 
 > Você manda um áudio, ele anota: o gasto vai para o orçamento, o dentista vai para a agenda. Metas, hábitos e água no mesmo lugar, dentro do Muse. Precisa ter o Muse. Produto independente, sem vínculo com a Meta. R$ 47, uma vez.
