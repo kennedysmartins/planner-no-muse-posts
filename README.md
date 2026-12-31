@@ -310,3 +310,15 @@ Não publicar no perfil: é só para a campanha paga, e só depois do ok da pess
 - Texto:
 
 > Chega de app que só manda notificação. Esse planner mora dentro do Muse: você fala, ele preenche. Precisa ter o Muse. Produto independente, sem vínculo com a Meta.
+
+### Preço no story
+
+- Stories (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/anuncio/pt-story-preco.png
+- Reserva sem o mascote (9:16): https://raw.githubusercontent.com/kennedysmartins/planner-no-muse-posts/main/images/anuncio/pt-story-preco-sem-mascote.png
+- Botão: Saiba mais
+- Título: O planner que você preenche falando
+- Descrição: Um pagamento só, sem mensalidade nossa
+- Preço da imagem: vale até 2027-01-15. Depois, não usar mais esta imagem
+- Texto:
+
+> Você fala, ele anota. Metas, hábitos, agenda e gastos num planner que mora dentro do Muse. Precisa ter o Muse. Produto independente, sem vínculo com a Meta. R$ 47, uma vez, até 15 de janeiro.
